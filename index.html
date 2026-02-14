@@ -1,31 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
   <title>Weather Forecast App</title>
-  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="style.css">
 </head>
-<body id="bg" class="min-h-screen bg-blue-100 flex justify-center items-center">
+<body>
 
-  <div class="bg-white p-6 rounded-xl shadow-lg w-full max-w-md">
-    <h1 class="text-2xl font-bold text-center mb-4">🌦 Weather Forecast</h1>
+  <div class="app">
+    <h1>🌤 Weather Forecast</h1>
 
-    <input id="cityInput" type="text" placeholder="Enter city name"
-      class="w-full p-2 border rounded mb-2" />
+    <input type="text" id="cityInput" placeholder="Enter city name">
 
-    <button id="searchBtn" class="w-full bg-blue-500 text-white p-2 rounded">Search</button>
-    <button id="locationBtn" class="w-full mt-2 bg-green-500 text-white p-2 rounded">Use Current Location</button>
+    <button id="searchBtn">Search Weather</button>
+    <button id="locationBtn">📍 Use Current Location</button>
 
-    <select id="recentCities" class="w-full mt-2 p-2 border rounded hidden"></select>
+    <p id="alert"></p>
 
-    <div id="error" class="text-red-500 mt-2"></div>
-
-    <div id="weather" class="mt-4 text-center"></div>
-    <div id="forecast" class="mt-4 grid grid-cols-1 gap-3"></div>
+    <div id="result"></div>
+    <div id="forecast"></div>
   </div>
 
-<script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>

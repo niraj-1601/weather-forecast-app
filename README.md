@@ -1,26 +1,25 @@
 # Weather Forecast Application
 
-This project is a responsive weather forecast web application developed using HTML, Tailwind CSS, and JavaScript. It allows users to check real-time weather conditions and extended forecasts for any city or their current location.
+This is a simple and responsive Weather Forecast web application developed using
+HTML, Tailwind CSS, and JavaScript.
 
 ## Features
-- City-based weather search
-- Current location weather
-- Recent searched cities dropdown
-- 5-day weather forecast
-- Temperature unit toggle (°C / °F)
-- Dynamic UI based on weather conditions
-- Error handling without JavaScript alerts
+- Search weather by city name
+- Get weather using current location
+- Real-time data using OpenWeatherMap API
+- Error handling for invalid city names
+- Responsive UI
 
-## Setup Instructions
-1. Clone the repository
-2. Open script.js and insert your OpenWeatherMap API key
-3. Open index.html in a browser
-
-## Tools & Technologies
-- HTML5
+## Technologies Used
+- HTML
 - Tailwind CSS
-- JavaScript (ES6)
+- JavaScript
 - OpenWeatherMap API
 
+## How to Run
+1. Download or clone the project
+2. Replace API key in script.js
+3. Open index.html using Live Server
+
 ## Author
-Developed as part of academic assignment
+Niraj Patil
